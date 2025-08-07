@@ -1,0 +1,10 @@
+import numpy as np
+arr1=np.zeros((4,5))
+arr2=np.ones((2,3,4))
+arr3=np.full((6),7)
+print("datatype of arr1:",arr1.dtype)
+print("shape of arr1:",arr1.shape)
+print("datatype of arr2:",arr2.dtype)
+print("shape of arr2:",arr2.shape)
+print("datatype of arr3:",arr3.dtype)
+print("shape of arr3:",arr3.shape)
